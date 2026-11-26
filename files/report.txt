@@ -1,0 +1,38 @@
+SOFTWARE OPERATIONS ANALYTICS REPORT
+========================================
+
+Total deployments           600
+Deployments per day         3.37
+Median lead time (h)        17.4
+Change failure rate (%)     10.8
+Total incidents             67
+MTTR (h)                    8.43
+SLA breach rate (%)         35.8
+
+Per-service summary
+----------------------------------------
+               deployments  failure_rate  median_lead_h  incidents  mttr_h  sla_breach_rate
+service                                                                                    
+auth                   124          0.06          15.87         13   10.67             0.46
+notifications           98          0.10          17.66         10    9.30             0.40
+payments               149          0.21          17.37         24    8.27             0.29
+reporting              126          0.09          18.39         13    8.23             0.31
+search                 103          0.05          16.53          7    3.89             0.43
+
+Highest change failure rate: payments (21.0%)
+Slowest recovery (MTTR): auth (10.67 h)
+
+Incident spike days (z > 2):
+opened
+2026-06-09    2
+2026-06-10    2
+2026-06-29    2
+2026-07-02    3
+2026-07-28    2
+2026-09-06    3
+2026-09-19    2
+2026-10-09    2
+2026-10-27    2
+2026-10-31    2
+2026-11-14    2
+2026-11-22    2
